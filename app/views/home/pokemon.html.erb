@@ -34,35 +34,80 @@
 						<h1 class="title-logo"><%= link_to image_tag("logo_ryoya_smile_circle.png", alt: "Ryo-ya Smile"), root_path %></h1>
 						<h2 class="title">Activitys<span>活動内容</span></h2>
 
-						<h2>ポケモン</h2>
+						<section>
+							<h2>ポケモン</h2>
 
-						<figure class="c mb30">
-							<%= image_tag("sample1_big.jpg", alt: "写真の説明を入れます") %>
-						</figure>
+							<figure class="c mb30">
+								<%= image_tag("pokemon/pokemon_2.jpg", alt: "ポケモン", class: "figure-image") %>
+							</figure>
+							<h3>
+								小学生からポケモンを始め、現在社会人になっても趣味の一環としてゲームやポケモンカードをプレイしております。
+							</h3>
+						</section>
 
-						<table class="ta1">
-							<caption>見出しが必要であればここを使います</caption>
-							<tr>
-								<th>サンプル見出し</th>
-								<td>サンプルテキスト。</td>
-							</tr>
-							<tr>
-								<th>サンプル見出し</th>
-								<td>サンプルテキスト。</td>
-							</tr>
-							<tr>
-								<th>サンプル見出し</th>
-								<td>サンプルテキスト。</td>
-							</tr>
-							<tr>
-								<th>サンプル見出し</th>
-								<td>サンプルテキスト。</td>
-							</tr>
-							<tr>
-								<th>サンプル見出し</th>
-								<td>サンプルテキスト。</td>
-							</tr>
-						</table>
+						<section>
+							<h2>ポケモンプレイヤーズプロフィール</h2>
+							<table class="ta1">
+								<caption>ゲーム</caption>
+								<tr>
+									<th>プレイ年数</th>
+									<td><%= get_age(Date.new(2002, 1, 1)) %>年（2002年1月～）</td>
+								</tr>
+								<tr>
+									<th>初プレイ作品</th>
+									<td>ポケットモンスター　銀</td>
+								</tr>
+								<tr>
+									<th>プレイした作品</th>
+									<td>
+										第一世代：<p>赤、緑、青、ピカチュウ版</p>
+										第二世代：<p>金、銀、クリスタル版</p>
+										第三世代：<p>ルビー、サファイア、ファイアレッド、リーフグリーン、エメラルド</p>
+										第四世代：<p>ダイヤモンド、ソウルシルバー</p>
+										第五世代：<p>ホワイト</p>
+										第六世代：<p>X、アルファサファイア</p>
+										第七世代：<p>サン、ムーン、ウルトラサン、ウルトラムーン</p>
+										第八世代：<p>Let's Go ピカチュウ、ソード、ブリリアントダイヤモンド、シャイニングパール、LEGENDSアルセウス</p>
+										第九世代：<p>スカーレット、バイオレット</p>
+									</td>
+								</tr>
+								<tr>
+									<th>好きなポケモン</th>
+									<td>ニンフィア</td>
+								</tr>
+								<tr>
+									<th>プレイスタイル</th>
+									<td>シナリオ攻略、図鑑完成、厳選、育成、対戦、色違い厳選</td>
+								</tr>
+								<tr>
+									<th>ランクマッチ最高順位</th>
+									<td>14803位（2020年4月　ソードシールド）</td>
+								</tr>
+							</table>
+							<table class="ta1">
+								<caption>カードゲーム</caption>
+								<tr>
+									<th>プレイ年数</th>
+									<td><%= get_age(Date.new(2023, 8, 1)) %>年（2023年8月～）</td>
+								</tr>
+								<tr>
+									<th>レギュレーション</th>
+									<td>スタンダード</td>
+								</tr>
+								<tr>
+									<th>好きなデッキ</th>
+									<td>ブイズバレットデッキ</td>
+								</tr>
+								<tr>
+									<th>好きなカード</th>
+									<td>ニンフィアex SAR</td>
+								</tr>
+								<tr>
+									<th>出場経歴</th>
+									<td>ジムバトル：<p>カードショップ ポプサン商会、トレカ秘密基地 秋葉原店</p></td>
+								</tr>
+							</table>
+						</section>
 
 					</article>
 
